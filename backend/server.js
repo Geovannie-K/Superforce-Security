@@ -87,6 +87,7 @@ doc.text(`Message: ${message || 'N/A'}`);
     /* ===============================
        SEND EMAIL AFTER PDF IS READY
        =============================== */
+  console.log("PDF finished writing");
  writeStream.on('finish', async () => {
   try {
     await transporter.sendMail({
@@ -105,7 +106,8 @@ doc.text(`Message: ${message || 'N/A'}`);
     if (fs.existsSync(pdfPath)) {
       fs.unlinkSync(pdfPath);
     }
-
+    
+console.log("Email sent successfully");
     res.redirect(303, '/thank-you.html');
 
   } catch (err) {
