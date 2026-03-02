@@ -1,0 +1,234 @@
+/* =====================================================
+   RESET
+===================================================== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 62.5%; /* 1rem = 10px */
+}
+
+/* ---------- VARIABLES ---------- */
+:root {
+  --primary: #364fc7;
+  --primary-light: #91a7ff;
+  --primary-dark: #243a9f;
+
+  --grey: #495057;
+  --grey-light: #e9ecef;
+  --dark: #212529;
+  --white: #ffffff;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 20px;
+
+  --nav-height: 90px;
+  --font: "Poppins", sans-serif;
+}
+
+/* ---------- GLOBAL ---------- */
+body {
+  font-family: var(--font);
+  color: var(--grey);
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 1200px;
+  width: 90%;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 4.8rem;
+  font-weight: 700;
+  color: var(--dark);
+  letter-spacing: -1px;
+}
+
+p {
+  font-size: 2rem;
+}
+
+a {
+  text-decoration: none;
+  font-size: 1.6rem;
+  color: var(--grey);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.7s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* NAVBAR */
+.navbar {
+  height: 90px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #e9ecef;
+  background: #ffffff;
+  position: relative;
+  z-index: 1000;
+}
+
+.nav-container {
+  max-width: 1200px;
+  width: 100%;
+  padding: 0 5%;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.company-name {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #212529;
+}
+
+/* NAV LINKS */
+.nav-btn {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+.nav-btn a {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: #495057;
+}
+
+/* CTA BUTTON */
+.quote-btn {
+  background: #364fc7;
+  color: #ffffff !important;
+  padding: 1.2rem 2.4rem;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* HAMBURGER */
+.nav-toggle {
+  display: none;
+  font-size: 2.8rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #212529;
+}
+
+/* MOBILE NAVBAR */
+@media (max-width: 900px) {
+
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-btn {
+    position: absolute;
+    top: 90px;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 2rem 5%;
+    gap: 0;
+    border-bottom: 1px solid #e9ecef;
+    display: none;
+  }
+
+  .nav-btn a {
+    width: 100%;
+    padding: 1.6rem 0;
+    font-size: 1.8rem;
+  }
+
+  .quote-btn {
+    width: 100%;
+    text-align: center;
+    margin-top: 1.6rem;
+  }
+
+  .nav-btn.active {
+    display: flex;
+  }
+}
+
+
+/* ---------- THANK YOU ---------- */
+.thank-you {
+  min-height: calc(100vh - var(--nav-height));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem;
+}
+
+.thank-you-card {
+  background-color: var(--white);
+  padding: 6rem 5rem;
+  border-radius: var(--radius-lg);
+  text-align: center;
+  max-width: 520px;
+}
+
+.check-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 2rem;
+  border-radius: 50%;
+  background-color: var(--primary);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.8rem;
+}
+
+.thank-you-card h1 {
+  font-size: 3.6rem;
+  color: var(--dark);
+  margin-bottom: 1.5rem;
+}
+
+.thank-you-card p {
+  font-size: 1.8rem;
+  margin-bottom: 3rem;
+}
+
+.home-btn {
+  display: inline-block;
+  padding: 1.4rem 3rem;
+  background-color: var(--primary);
+  color: var(--white);
+  border-radius: var(--radius-md);
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.home-btn:hover {
+  background-color: var(--primary-dark);
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  padding: 2rem 0;
+  text-align: center;
+  font-size: 1.3rem;
+  color: var(--grey);
+}

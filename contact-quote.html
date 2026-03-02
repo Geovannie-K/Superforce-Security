@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Request a Quote | Superforce Security</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="contact-quote.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="nav-container">
+    <a class="company-name" href="index.html">Superforce Security</a>
+
+    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+
+    <nav class="nav-btn">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About Us</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact-quote.html" class="quote-btn">Request a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <h1>Get in Touch</h1>
+    <p>
+      Whether you need a custom security solution or have questions about our
+      services, we're here to help. Fill out the form below and our team will
+      respond within 24 hours.
+    </p>
+  </div>
+</section>
+
+<!-- FORM SECTION -->
+<section class="form-section">
+  <div class="container">
+
+    <h2>Quote Details</h2>
+    <p class="form-subtext">
+      Complete the fields below to request a quote for security services.
+    </p>
+
+    <form
+      class="quote-form"
+      action="http://localhost:3000/submit-quote"
+      method="POST"
+    >
+
+
+
+    <input type="hidden" name="_next" value="thank-you.html">
+
+      <div class="form-grid">
+
+  <!-- FIRST NAME -->
+  <div class="form-group">
+    <label>First Name</label>
+    <input type="text" name="first_name" placeholder="First name" required>
+  </div>
+
+  <!-- MIDDLE NAME -->
+  <div class="form-group">
+    <label>Middle Name</label>
+    <input type="text" name="middle_name" placeholder="Middle name (optional)">
+  </div>
+
+  <!-- LAST NAME -->
+  <div class="form-group">
+    <label>Last Name</label>
+    <input type="text" name="last_name" placeholder="Last name" required>
+  </div>
+
+  <!-- PHONE NUMBER -->
+  <div class="form-group">
+    <label>Telephone Number</label>
+    <input 
+      type="tel" 
+      name="phone" 
+      placeholder="e.g. 1876-555-1234" 
+      required
+    >
+  </div>
+
+        <div class="form-group">
+          <label>Service Type</label>
+          <select name="service_type" required>
+            <option value="">Select service type</option>
+            <option>Unarmed Guards</option>
+            <option>Armed Guards</option>
+            <option>Unarmed & Armed Guards</option>
+            <option>24 Hour Radio Controlled Bodyguards</option>
+            <option>Monitoring & Armed Response</option>
+            <option>Canine Services</option>
+            <option>Private Investigation</option>
+            <option>Access Control</option>
+            <option>Burglar, Panic & Fire Alarm Systems</option>
+            <option>Excursion Security Services</option>
+          </select>
+
+        </div>
+
+        <div class="form-group">
+          <label>Property Type</label>
+          <input type="text" name="property_type" placeholder="e.g. Commercial, Residential" required>
+        </div>
+
+        <div class="form-group">
+          <label>Number of Locations</label>
+          <input type="number" name="locations" placeholder="e.g. 1">
+        </div>
+
+        <div class="form-group">
+          <label>Approximate Start Date</label>
+          <input type="date" name="start_date">
+        </div>
+
+        <div class="form-group">
+          <label>Hours / Coverage Needed</label>
+          <input type="text" name="coverage" placeholder="e.g. 24/7, Night Shift">
+        </div>
+
+        <div class="form-group">
+          <label>Budget Range (Optional)</label>
+          <input type="text" name="budget" placeholder="Optional">
+        </div>
+
+      </div>
+
+      <div class="form-group full-width">
+        <label>Industries / Client Type</label>
+        <div class="checkbox-grid">
+          <label><input type="checkbox" name="industries[]" value="Corporate Offices"> Corporate Offices</label>
+          <label><input type="checkbox" name="industries[]" value="Residential Complexes"> Residential Complexes</label>
+          <label><input type="checkbox" name="industries[]" value="Hospitals & Healthcare"> Hospitals & Healthcare</label>
+          <label><input type="checkbox" name="industries[]" value="Events & Venues"> Events & Venues</label>
+          <label><input type="checkbox" name="industries[]" value="Retail & Shopping Centers"> Retail & Shopping Centers</label>
+          <label><input type="checkbox" name="industries[]" value="Industrial & Warehouses"> Industrial & Warehouses</label>
+          <label><input type="checkbox" name="industries[]" value="Education & Campuses"> Education & Campuses</label>
+        </div>
+      </div>
+
+      <div class="form-group full-width">
+        <label>Message</label>
+        <textarea name="message" rows="5" placeholder="Tell us more about your security needs"></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">
+        Submit Inquiry
+      </button>
+
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+
+    <div class="footer-grid">
+      <!-- COMPANY -->
+      <div class="footer-col">
+        <h4>Superforce Security</h4>
+        <p class="footer-desc">
+          Professional security services you can trust. Licensed, insured,
+          and dedicated to protecting what matters most.
+        </p>
+        <p class="footer-contact">✉️ superforcesecurityjamaica@gmail.com</p>
+      </div>
+
+      <!-- QUICK LINKS -->
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- SERVICES -->
+      <div class="footer-col">
+        <h4>Our Services</h4>
+        <ul>
+          <li>Unarmed & Armed Guards</li>
+          <li>24 Hour Radio Controlled Bodyguards</li>
+          <li>Monitoring & Armed Response</li>
+          <li>Canine Services</li>
+          <li>Private Investigation</li>
+          <li>Access Control</li>
+          <li>Burglar, Panic & Fire Alarm</li>
+          <li>Excursion Services</li>
+        </ul>
+      </div>
+
+      <!-- LEGAL -->
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy policy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- BADGES -->
+    <div class="footer-badges">
+      <span>Licensed</span>
+      <span>Fully Insured</span>
+      <span>24/7 Support</span>
+    </div>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+      <p class="web-rights">© 2026 Superforce Security. All rights reserved. Developed by Geovannie Kevin Kirby</p>
+      <a href="https://www.facebook.com/p/Super-Force-Security-Limited-100054243500785/" class="facebook-link">
+        <img src="svg/facebook-svgrepo-com.svg" alt="Facebook" width="20">
+      </a>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  const toggle = document.querySelector('.nav-toggle');
+  const nav = document.querySelector('.nav-btn');
+
+  toggle.addEventListener('click', () => {
+    nav.classList.toggle('active');
+  });
+</script>
+
+</body>
+</html>

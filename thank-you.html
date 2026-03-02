@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Thank You | Superforce Security</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="thank-you.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="nav-container">
+    <a class="company-name" href="index.html">Superforce Security</a>
+
+    <button class="nav-toggle" aria-label="Toggle menu">☰</button>
+
+    <nav class="nav-btn">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="about.html">About Us</a>
+      <a href="careers.html">Careers</a>
+      <a href="contact.html">Contact</a>
+      <a href="contact-quote.html" class="quote-btn">Request a Quote</a>
+    </nav>
+  </div>
+</header>
+
+<!-- THANK YOU SECTION -->
+<section class="thank-you">
+  <div class="thank-you-card">
+    <div class="check-icon">✔</div>
+
+    <h1>Thank You!</h1>
+    <p>
+      Your request has been successfully submitted.  
+      A member of the Superforce Security team will review your information
+      and contact you within 24 hours.
+    </p>
+
+    <a href="index.html" class="home-btn">
+      Back to Homepage
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-bottom">
+      © 2026 Superforce Security. All rights reserved. Developed by Geovannie Kevin Kirby
+    </div>
+  </div>
+</footer>
+
+<script>
+  const toggle = document.querySelector('.nav-toggle');
+  const nav = document.querySelector('.nav-btn');
+
+  toggle.addEventListener('click', () => {
+    nav.classList.toggle('active');
+  });
+</script>
+
+</body>
+</html>
